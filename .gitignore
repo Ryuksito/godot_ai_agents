@@ -1,0 +1,27 @@
+# Dependencias pesadas (Submódulos)
+lib/godot-cpp/
+lib/libtorch/
+
+bin/
+
+# Archivos de compilación (SCons y C++)
+.sconsign.dblite
+src/*.o
+src/*.os
+**/*.a
+**/*.obj
+
+# Binarios generados (Opcional)
+# Si quieres que otros compilen su propia versión, ignora las DLL
+# Si quieres ofrecer una versión lista para usar, no las ignores
+bin/*.dll
+bin/*.exp
+bin/*.lib
+bin/*.pdb
+
+# Metadatos de editores
+.vscode/
+.history/
+
+# Archivos temporales de Python (SCons)
+__pycache__/
